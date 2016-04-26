@@ -1,1 +1,7 @@
-[Endpoints](https://github.com/SarahG-Fitbug/API-Documentaion/wiki/Overview)
+Endpoints
+   * Generic API  
+     * Login
+     * Nutrition
+     * Activity
+   * User Specific API
+
