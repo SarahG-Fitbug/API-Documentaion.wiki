@@ -1,1 +1,1 @@
-[Enpoints](https://github.com/SarahG-Fitbug/API-Documentaion/wiki/Overview)
+[Endpoints](https://github.com/SarahG-Fitbug/API-Documentaion/wiki/Overview)
